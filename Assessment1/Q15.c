@@ -14,11 +14,11 @@ int main()
             c = c/10;
         }
         e = (a-d)+rev;
-        printf("Reversed number: %d", e);
+        printf("Reversed number: %d\n", e);
     }
     else
     {
-        printf("Invalid input. Please enter a four-digit number.");
+        printf("Invalid input.");
     }
     return 0;
 }

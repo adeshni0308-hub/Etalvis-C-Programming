@@ -1,9 +1,4 @@
-
-# Ignore compiled executable files
-*.exe
-
-# Ignore object files
-*.o
-
-# Ignore debug files
-*.out
+# Ignore all files except C files
+*
+!*/
+!*.c
